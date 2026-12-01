@@ -6,4 +6,4 @@ Online shops built by the **Startup Studio**, an n8n team of a co-founder, desig
 |---|---|---|
 | **Litchi-head** | Evidence first, decisions yours — Readable AI-assisted research briefs for self-directed investors: evidence, different perspectives and clear risk explanations. No tips, no promises. | [Open](https://GastonRicheal.github.io/my-shops/litchi-head/) |
 
-_Updated automatically: 2026-11-18 13:53_
+_Updated automatically: 2026-12-01 11:00_
